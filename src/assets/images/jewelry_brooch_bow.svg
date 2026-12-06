@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bg-bro" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7F2EA"/>
+      <stop offset="100%" stop-color="#E9DDD0"/>
+    </linearGradient>
+    <linearGradient id="gold-bro" x1="100" y1="100" x2="300" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DEC087"/>
+      <stop offset="55%" stop-color="#9B7246"/>
+      <stop offset="100%" stop-color="#D2AF71"/>
+    </linearGradient>
+    <radialGradient id="pearl-bro" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="70%" stop-color="#F5EDE3"/>
+      <stop offset="100%" stop-color="#D6C7B5"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" rx="28" fill="url(#bg-bro)"/>
+  <ellipse cx="200" cy="296" rx="95" ry="20" fill="#D8C9B6" opacity="0.55"/>
+  <!-- Minimalist Crown-Bow Hairpin / Brooch Motif -->
+  <path d="M118 205C118 164 156 146 200 184C244 146 282 164 282 205C282 236 244 246 200 206C156 246 118 236 118 205Z" stroke="url(#gold-bro)" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M188 210L154 274M212 210L246 274" stroke="url(#gold-bro)" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="200" cy="195" r="20" fill="url(#pearl-bro)" stroke="#B68F5A" stroke-width="2"/>
+  <circle cx="152" cy="186" r="7" fill="url(#pearl-bro)" stroke="#B68F5A" stroke-width="1.5"/>
+  <circle cx="248" cy="186" r="7" fill="url(#pearl-bro)" stroke="#B68F5A" stroke-width="1.5"/>
+</svg>

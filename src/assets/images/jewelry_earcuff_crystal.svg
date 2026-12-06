@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bg-ec" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF6F0"/>
+      <stop offset="100%" stop-color="#EDE2D4"/>
+    </linearGradient>
+    <linearGradient id="gold-ec" x1="80" y1="100" x2="320" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DEC087"/>
+      <stop offset="50%" stop-color="#9A7145"/>
+      <stop offset="100%" stop-color="#C9A263"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="28" fill="url(#bg-ec)"/>
+  <rect x="78" y="255" width="244" height="32" rx="16" fill="#E1D4C3" opacity="0.7"/>
+  <!-- Left Earcuff -->
+  <path d="M168 138C136 138 118 164 118 196C118 228 136 250 168 250" stroke="url(#gold-ec)" stroke-width="14" stroke-linecap="round"/>
+  <path d="M168 158C146 158 134 175 134 196C134 217 146 232 168 232" stroke="url(#gold-ec)" stroke-width="8" stroke-linecap="round"/>
+  <!-- Crystal Studs -->
+  <circle cx="122" cy="182" r="5" fill="#FFFFFF" stroke="#B68F5A" stroke-width="1.2"/>
+  <circle cx="120" cy="198" r="5" fill="#FFFFFF" stroke="#B68F5A" stroke-width="1.2"/>
+  <circle cx="124" cy="214" r="5" fill="#FFFFFF" stroke="#B68F5A" stroke-width="1.2"/>
+  <!-- Right Earcuff -->
+  <path d="M232 138C264 138 282 164 282 196C282 228 264 250 232 250" stroke="url(#gold-ec)" stroke-width="14" stroke-linecap="round"/>
+  <path d="M232 158C254 158 266 175 266 196C266 217 254 232 232 232" stroke="url(#gold-ec)" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="278" cy="182" r="5" fill="#FFFFFF" stroke="#B68F5A" stroke-width="1.2"/>
+  <circle cx="280" cy="198" r="5" fill="#FFFFFF" stroke="#B68F5A" stroke-width="1.2"/>
+  <circle cx="276" cy="214" r="5" fill="#FFFFFF" stroke="#B68F5A" stroke-width="1.2"/>
+</svg>

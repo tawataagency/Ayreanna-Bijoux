@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bg-chok" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8F3EC"/>
+      <stop offset="100%" stop-color="#EAE0D2"/>
+    </linearGradient>
+    <linearGradient id="gold-chok" x1="100" y1="80" x2="300" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DFC086"/>
+      <stop offset="50%" stop-color="#9A7145"/>
+      <stop offset="100%" stop-color="#D7B474"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="28" fill="url(#bg-chok)"/>
+  <ellipse cx="200" cy="306" rx="95" ry="18" fill="#D9CBB9" opacity="0.5"/>
+  <path d="M116 96C116 168 152 212 200 212C248 212 284 168 284 96" stroke="url(#gold-chok)" stroke-width="7" stroke-linecap="round"/>
+  <path d="M132 96C132 154 162 190 200 190C238 190 268 154 268 96" stroke="#3F3024" stroke-width="4" stroke-linecap="round" opacity="0.75"/>
+  <line x1="200" y1="212" x2="200" y2="236" stroke="url(#gold-chok)" stroke-width="3.5"/>
+  <circle cx="200" cy="264" r="28" fill="url(#gold-chok)" stroke="#8C6239" stroke-width="2"/>
+  <circle cx="200" cy="264" r="20" fill="none" stroke="#F8F3EC" stroke-width="1.5" opacity="0.8"/>
+  <path d="M200 250L203.5 260.5L214 264L203.5 267.5L200 278L196.5 267.5L186 264L196.5 260.5Z" fill="#FBF8F4"/>
+</svg>

@@ -1,0 +1,8 @@
+{
+  "name": "اکسسوری آیریانا",
+  "description": "پیش‌نمایش فروشگاه اینترنتی اکسسوری آیریانا — فروش آنلاین انواع اکسسوری و زیورآلات زنانه و دخترانه",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
